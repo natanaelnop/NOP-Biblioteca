@@ -1,0 +1,13 @@
+# Pastas do Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+[Oo]bj/
+[Bb]in/
+
+# Arquivos de usuário e temporários
+*.user
+*.aps
+*.opendb
+*.pdb
